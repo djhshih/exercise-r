@@ -1,5 +1,10 @@
 # Programming Exercises for R
 
+## Instructions
+
+Please submit your R scripts (or R Markdown files) and PDF (or HTML) outputs.
+Do *not* include any data files.
+
 ## Mutation data analysis
 
 The mutation data is in `data/mutations_sclc_ucologne_2015.rds`.
