@@ -56,7 +56,7 @@ The structural variant data is in `data/sv_sclc_ucologne_2015.tsv`.
 1. For each gene involved in a structural variant (SV), determine the expression 
    level of the gene in the sample that harbours the SV.
 2. Identify SVs that satisfy the following critiera:
-      - The involved pair of genes both have elevated expression levels
+      - The involved pair of genes both have higher expression levels
         in samples with the SV compared to samples without the SV.
       - The second gene in the pair is in frame.
 
