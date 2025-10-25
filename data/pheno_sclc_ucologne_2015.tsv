@@ -1,4 +1,13 @@
 patient_id	age	sex	ethnicity	n_stage	m_stage	uicc_tumor_stage	smoker	smoking_history	previous_treatment	method_of_sample_procurement	neoadj_chemo	chemotherapy	radiation_therapy	os_status	pfs_months	os_months
+sclc_ucologne_2015_S02384	69	Female	Caucasian	1	1b	IV	Current	Smoking Pack years:40	Relapse	Biopsy	No	Yes	No	1:DECEASED	5	13
+sclc_ucologne_2015_S02385	69	Female	Caucasian	3	1a	IV	Former	Smoking Pack years:40	Relapse	Biopsy	No	Yes	Yes	1:DECEASED	10	12
+sclc_ucologne_2015_S02397	48	Female	Asian	0	0	Ia	Former	Smoking Pack years:0.75	Untreated	Surgical Resection	Yes	No	No	0:LIVING	NA	4
+sclc_ucologne_2015_S02398	62	Male	Asian	1	0	IIa	Current	Smoking Pack years:20	Untreated	Surgical Resection	No	Yes	No	0:LIVING	NA	81
+sclc_ucologne_2015_S02400	44	Male	Asian	1	0	IIa	Former	Smoking Pack years:18	Untreated	Surgical Resection	No	No	No	1:DECEASED	NA	0
+sclc_ucologne_2015_S02401	72	Male	Asian	2	0	IIIa	Current	Smoking Pack years:55	Untreated	Surgical Resection	No	No	No	0:LIVING	NA	1
+sclc_ucologne_2015_S02402	57	Male	Asian	0	0	Ib	Current	Smoking Pack years:40	Untreated	Surgical Resection	No	Yes	No	0:LIVING	NA	47
+sclc_ucologne_2015_S02403	76	Male	Asian	0	0	IIa	Current	Smoking Pack years:50	Untreated	Surgical Resection	No	No	No	0:LIVING	NA	7
+sclc_ucologne_2015_S02404	75	Male	Asian	0	0	IIa	Current	Smoking Pack years:50	Untreated	Surgical Resection	No	No	No	1:DECEASED	NA	1
 sclc_ucologne_2015_S00022	47	Male		2	0	IIIa	Current		Untreated	Surgical Resection	No	Yes	Yes	1:DECEASED	36	38
 sclc_ucologne_2015_S00035	65	Female		1	1	IV	Former		Untreated	Surgical Resection	No	Yes	No	1:DECEASED	NA	12
 sclc_ucologne_2015_S00050	47	Male		0	0	Ia	Current		Untreated	Surgical Resection	No	Yes	Yes	1:DECEASED	23	42
@@ -110,12 +119,3 @@ sclc_ucologne_2015_S02375	75	Female		0	x	Ia	Current	Smoking Pack years:60	Untrea
 sclc_ucologne_2015_S02376	57	Female		0	0	Ia	Current	Smoking Pack years:43	Untreated	Surgical Resection	No	No	No	0:LIVING	NA	13
 sclc_ucologne_2015_S02378	70	Female		0	0	Ia	Current	Smoking Pack years:100	Untreated	Surgical Resection	No	Yes	Yes	0:LIVING	NA	34
 sclc_ucologne_2015_S02382	59	Male	Caucasian	3	1a	IV	Current	Smoking Pack years:40	Relapse	Biopsy	No	Yes	Yes	1:DECEASED	5	16
-sclc_ucologne_2015_S02384	69	Female	Caucasian	1	1b	IV	Current	Smoking Pack years:40	Relapse	Biopsy	No	Yes	No	1:DECEASED	5	13
-sclc_ucologne_2015_S02385	69	Female	Caucasian	3	1a	IV	Former	Smoking Pack years:40	Relapse	Biopsy	No	Yes	Yes	1:DECEASED	10	12
-sclc_ucologne_2015_S02397	48	Female	Asian	0	0	Ia	Former	Smoking Pack years:0.75	Untreated	Surgical Resection	Yes	No	No	0:LIVING	NA	4
-sclc_ucologne_2015_S02398	62	Male	Asian	1	0	IIa	Current	Smoking Pack years:20	Untreated	Surgical Resection	No	Yes	No	0:LIVING	NA	81
-sclc_ucologne_2015_S02400	44	Male	Asian	1	0	IIa	Former	Smoking Pack years:18	Untreated	Surgical Resection	No	No	No	1:DECEASED	NA	0
-sclc_ucologne_2015_S02401	72	Male	Asian	2	0	IIIa	Current	Smoking Pack years:55	Untreated	Surgical Resection	No	No	No	0:LIVING	NA	1
-sclc_ucologne_2015_S02402	57	Male	Asian	0	0	Ib	Current	Smoking Pack years:40	Untreated	Surgical Resection	No	Yes	No	0:LIVING	NA	47
-sclc_ucologne_2015_S02403	76	Male	Asian	0	0	IIa	Current	Smoking Pack years:50	Untreated	Surgical Resection	No	No	No	0:LIVING	NA	7
-sclc_ucologne_2015_S02404	75	Male	Asian	0	0	IIa	Current	Smoking Pack years:50	Untreated	Surgical Resection	No	No	No	1:DECEASED	NA	1
