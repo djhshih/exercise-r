@@ -7,7 +7,7 @@ Do *not* include any data files.
 
 ## Mutation data analysis
 
-The mutation data is in `data/mutations_sclc_ucologne_2015.rds`.
+The mutation data is in `data/mutations_sclc_ucologne_2015.rds`.  
 The clinical data is in `data/pheno_sclc_ucologne_2015.tsv`.
 
 1. Categorize variants based on their expected effects using the
