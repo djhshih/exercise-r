@@ -25,9 +25,7 @@ The clinical data is in `data/pheno_sclc_ucologne_2015.tsv`.
      - an estimate of effect size
      - p value
      - q value
-4. Perform a literature search and explain the function of each candidate
-   gene specifically in small cell lung cancer.
-5. Compare the tumour mutation burden in smokers vs. non-smokers.
+4. Compare the tumour mutation burden in smokers vs. non-smokers.
 
 
 ## Differential gene expression analysis
